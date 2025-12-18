@@ -1,0 +1,10 @@
+{
+  "name": "nagla",
+  "private": true,
+  "workspaces": [
+    "design-system",
+    "naglaMobile",
+    "nagla-backend",
+    "nagla-web"
+  ]
+}
